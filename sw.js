@@ -7,7 +7,7 @@
  *  - 환율·지도 등 외부 주소 요청은 건드리지 않습니다.
  *  - HTML 파일만 단독으로 쓸 때는 필요 없습니다.
  */
-const CACHE = 'china-trip-2026-v1';
+const CACHE = 'china-trip-2026-v2';
 const PAGES = ['./', './index.html', './china_trip_manager_2026.html', './china_trip_manager_2026_galaxy.html'];
 
 self.addEventListener('install', (event) => {
